@@ -175,7 +175,7 @@ Open the project in Visual Studio Code and run the application using your prefer
 
 **Sanskar Bhilavade**
 
-Final Year Engineering Project
+First Year Engineering Project
 
 ---
 
