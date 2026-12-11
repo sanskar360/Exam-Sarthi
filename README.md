@@ -122,73 +122,64 @@
 npm test
 ```
 
-## ⚙️ Installation
-119: 
-120: ### Clone the Repository
-121: 
-122: ```bash
-123: git clone https://github.com/your-username/ExamSarthi.git
-124: ```
-125: 
-126: ### Navigate to Project Directory
-127: 
-128: ```bash
-129: cd ExamSarthi
-130: ```
-131: 
-132: ### Start the Application
-133: 
-134: Open the project in Visual Studio Code and run the application using your preferred local server setup.
-135: 
-136: ---
-137: 
-138: ## 📈 Workflow
-139: 
-140: 1. User Registration/Login
-141: 2. Authentication Verification
-142: 3. Dashboard Access
-143: 4. Exam Selection
-144: 5. Question Attempting
-145: 6. Automatic Evaluation
-146: 7. Result Generation
-147: 8. Performance Analysis
-148: 9. Progress Tracking
-149: 
-150: ---
-151: 
-152: ## 🎯 Objectives
-153: 
-154: * Provide an online examination practice platform.
-155: * Help students assess their preparation level.
-156: * Deliver instant feedback and performance analysis.
-157: * Improve exam readiness through repeated practice.
-158: * Offer a clean and accessible learning environment.
-159: 
-160: ---
-161: 
-162: ## 🔮 Future Enhancements
-163: 
-164: * AI-Based Performance Prediction
-165: * Personalized Study Recommendations
-166: * Online Payment Integration
-167: * GPS-Based Exam Center Guidance
-168: * Advanced Analytics Dashboard
-169: * Cloud Database Integration
-170: * Leaderboards and Ranking System
-171: 
-172: ---
-173: 
-174: ## 👨‍💻 Developed By
-175: 
-176: **Sanskar Bhilavade**
-177: 
-178: Final Year Engineering Project
-179: 
-180: ---
-181: 
-182: ## 📄 License
-183: 
-184: This project is developed for educational and academic purposes.
-185: 
-186: 
-187: 
+### Navigate to Project Directory
+
+```bash
+cd ExamSarthi
+```
+
+### Start the Application
+
+Open the project in Visual Studio Code and run the application using your preferred local server setup.
+
+---
+
+## 📈 Workflow
+
+1. User Registration/Login
+2. Authentication Verification
+3. Dashboard Access
+4. Exam Selection
+5. Question Attempting
+6. Automatic Evaluation
+7. Result Generation
+8. Performance Analysis
+9. Progress Tracking
+
+---
+
+## 🎯 Objectives
+
+* Provide an online examination practice platform.
+* Help students assess their preparation level.
+* Deliver instant feedback and performance analysis.
+* Improve exam readiness through repeated practice.
+* Offer a clean and accessible learning environment.
+
+---
+
+## 🔮 Future Enhancements
+
+* AI-Based Performance Prediction
+* Personalized Study Recommendations
+* Online Payment Integration
+* GPS-Based Exam Center Guidance
+* Advanced Analytics Dashboard
+* Cloud Database Integration
+* Leaderboards and Ranking System
+
+---
+
+## 👨‍💻 Developed By
+
+**Sanskar Bhilavade**
+
+First Year Engineering Project
+
+---
+
+## 📄 License
+
+This project is developed for educational and academic purposes.
+
+
